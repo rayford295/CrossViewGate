@@ -63,7 +63,7 @@ preparedness-style validation:
 ## Reproduction Commands
 
 ```powershell
-cd "<repo_root>"
+cd <path-to-CrossViewGate>
 
 earthengine set_project extended-acumen-502205-v5
 
