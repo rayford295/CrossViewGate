@@ -4,7 +4,7 @@ Four-page short-paper version of the full manuscript
 (`../manuscript.md`, "Trust the view that sees the target"), reframed for
 the 5th ACM SIGSPATIAL International Workshop on Searching and Mining Large
 Collections of Geospatial Data (GeoSearch '26). It does not replace the
-full manuscript or the short draft in `../short_draft/`.
+full manuscript.
 
 ## Target
 
