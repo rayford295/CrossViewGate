@@ -15,9 +15,11 @@
 
 </div>
 
-> **Accepted** as a lightning talk at the 5th ACM SIGSPATIAL Workshop on Searching and
-> Mining Large Collections of Geospatial Data (**GeoSearch 2026**), Riverside, CA,
-> 3 November 2026. Yifan Yang and Lei Zou, Department of Geography, Texas A&M University.
+> **Published** in the Proceedings of the 5th ACM SIGSPATIAL International Workshop on
+> Searching and Mining Large Collections of Geospatial Data (**GeoSearch '26**), pp. 81–84,
+> [doi:10.1145/3849732.3857333](https://doi.org/10.1145/3849732.3857333). Presented as a
+> lightning talk in Riverside, CA, 3 November 2026. Yifan Yang and Lei Zou, Department of
+> Geography, Texas A&M University.
 > Slides and speaker script: [`talk/geosearch2026/`](talk/geosearch2026/).
 
 Satellite and street-view imagery see different parts of a damaged
@@ -166,16 +168,30 @@ No-Go or sensitivity-only findings, recorded with their consumed-data ledger in
 
 ```bibtex
 @inproceedings{yang2026disagree,
+  author    = {Yang, Yifan and Zou, Lei},
   title     = {When Satellite and Street Views Disagree: Cross-View Complementarity
                in Disaster Damage Assessment},
-  author    = {Yang, Yifan and Zou, Lei},
   booktitle = {Proceedings of the 5th ACM SIGSPATIAL International Workshop on
-               Searching and Mining Large Collections of Geospatial Data (GeoSearch '26)},
+               Searching and Mining Large Collections of Geospatial Data},
+  series    = {GeoSearch '26},
   year      = {2026},
+  pages     = {81--84},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {Riverside, CA, USA},
+  isbn      = {9798400730580},
   doi       = {10.1145/3849732.3857333},
-  note      = {Lightning talk. Code: https://github.com/rayford295/CrossViewGate}
+  url       = {https://doi.org/10.1145/3849732.3857333}
 }
 ```
+
+ACM reference format:
+
+> Yifan Yang and Lei Zou. 2026. When Satellite and Street Views Disagree: Cross-View
+> Complementarity in Disaster Damage Assessment. In *Proceedings of the 5th ACM SIGSPATIAL
+> International Workshop on Searching and Mining Large Collections of Geospatial Data
+> (GeoSearch '26), November 3–6, 2026, Riverside, CA, USA.* ACM, New York, NY, USA, 81–84.
+> https://doi.org/10.1145/3849732.3857333
 
 ## Acknowledgments
 

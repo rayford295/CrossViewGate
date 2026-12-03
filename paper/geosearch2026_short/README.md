@@ -1,6 +1,6 @@
 # GeoSearch 2026 Short Paper (4 pages)
 
-**Status:** accepted as a lightning talk. The version tracked here is the **camera-ready** (prepared 2026-10-03, due 2026-10-12): ACM rights block, DOI 10.1145/3849732.3857333, ISBN 979-8-4007-3058-0/2026/11, CCS concepts, no page numbers, and a readability revision (shorter sentences, fewer inline statistics). Figure 2 is now the gate-coefficient panel alone (`figures/fig3_gate_coef.pdf`, single column); the conflict-accuracy bars it replaced are the "Conflict acc." columns of Table 1. Figures 1 and 3 are two-column floats. Bibliography adds RAPID (arXiv:2606.21819) and RAPIDMap (arXiv:2609.00046).
+**Status:** published in the GeoSearch '26 proceedings, pp. 81–84, <https://doi.org/10.1145/3849732.3857333> (ACM Digital Library, online 2026-11-17); presented as a lightning talk on 2026-11-03. The version tracked here is the **camera-ready** (prepared 2026-10-03, due 2026-10-12): ACM rights block, DOI 10.1145/3849732.3857333, ISBN 979-8-4007-3058-0/2026/11, CCS concepts, no page numbers, and a readability revision (shorter sentences, fewer inline statistics). Figure 2 is now the gate-coefficient panel alone (`figures/fig3_gate_coef.pdf`, single column); the conflict-accuracy bars it replaced are the "Conflict acc." columns of Table 1. Figures 1 and 3 are two-column floats. Bibliography adds RAPID (arXiv:2606.21819) and RAPIDMap (arXiv:2609.00046).
 
 ## Final verification (2026-10-05)
 
